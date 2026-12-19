@@ -21,6 +21,14 @@ import PageBackButton from "@/components/ui/PageBackButton.vue";
             >
                 instagram.com/teh_question/
             </a>
+            <a
+                class="text-link"
+                href="https://www.instagram.com/crownheightswritersgroup"
+                target="_blank"
+                rel="noreferrer"
+            >
+                instagram.com/crownheightswritersgroup
+            </a>
         </address>
     </section>
 </template>
